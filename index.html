@@ -351,6 +351,12 @@
             margin: 0 auto;
             padding: 0.6em 1.2em;
             }
+            .topic-grid {
+                display: inline-grid;
+                grid-template-columns: max-content max-content;
+                gap: 0.4em 3em;
+                text-align: left;
+            }
     </style>
   
 <!-- Header section including photograph, name, affiliations and contact email -->
@@ -376,8 +382,12 @@
         <div class = "header-box"><h2>-  Research Topics  -</h2></div>
         <div class="text-content" style="text-align: center;">
             <p><br> Postdoctoral research in <a href="https://www.asterochronometry.eu/index.html"> Asterochronometry</a> and <a href="https://sites.google.com/inaf.it/stardance/home?authuser=0"> StarDance</a> <br></p>
-            <p>✧ &nbsp; <em>  Asteroseismology </em> &nbsp;&nbsp; ✧ &nbsp; <em>  Binary stars </em></p>
-            <p>✧ &nbsp; <em>  Star clusters </em> &nbsp;&nbsp; ✧ &nbsp; <em>  Galactic archaeology</em><br><br></p>
+            <div class="topic-grid">
+                <span>✧ <em>Asteroseismology</em></span>
+                <span>✧ <em>Binary stars</em></span>
+                <span>✧ <em>Star clusters</em></span>
+                <span>✧ <em>Galactic archaeology</em></span>
+            </div>
 
             <p> PhD<br>
             <p>✧ &nbsp; <em>Globular clusters</em> &nbsp;&nbsp; ✧ &nbsp; <em>  Multiple stellar populations</em></p>
