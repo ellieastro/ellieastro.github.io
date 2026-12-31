@@ -164,21 +164,28 @@
                 height: 5vw;
             }
                         html {
-            box-sizing: border-box;
-            border: 6px groove rgba(204, 163, 255, 0.6);
-            min-height: 100%;
+                box-sizing: border-box;
+                border: 6px groove rgba(204, 163, 255, 0.6);
+                min-height: 100%;
             }
 
             *, *::before, *::after {
-            box-sizing: inherit;
+                box-sizing: inherit;
             }
             .header-box {
-            background-color: rgba(204, 163, 255, 0.1);
-            border: 5px groove rgba(204, 163, 255, 0.6);
-            border-radius: 16px;
-            width: 60vw;
-            margin: 0 auto;
-            padding: 0.6em 1.2em;
+                background-color: rgba(204, 163, 255, 0.1);
+                border: 5px groove rgba(204, 163, 255, 0.6);
+                border-radius: 16px;
+                width: 60vw;
+                margin: 0 auto;
+                padding: 0.6em 1.2em;
+            }
+            .topic-grid {
+                display: inline-grid;
+                grid-template-columns: max-content max-content;
+                gap: 0.4em 3em;
+                text-align: left;
+                font-size: 1.75vw;
             }
         }
 
@@ -335,27 +342,28 @@
                 height: 5vw;
             }
             html {
-            box-sizing: border-box;
-            border: 7px groove rgba(204, 163, 255, 0.6);
-            min-height: 100%;
+                box-sizing: border-box;
+                border: 7px groove rgba(204, 163, 255, 0.6);
+                min-height: 100%;
             }
 
             *, *::before, *::after {
-            box-sizing: inherit;
+                box-sizing: inherit;
             }
             .header-box {
-            background-color: rgba(204, 163, 255, 0.1);
-            border: 5px groove rgba(204, 163, 255, 0.6);
-            border-radius: 16px;
-            width: 60vw;
-            margin: 0 auto;
-            padding: 0.6em 1.2em;
+                background-color: rgba(204, 163, 255, 0.1);
+                border: 5px groove rgba(204, 163, 255, 0.6);
+                border-radius: 16px;
+                width: 60vw;
+                margin: 0 auto;
+                padding: 0.6em 1.2em;
             }
             .topic-grid {
                 display: inline-grid;
                 grid-template-columns: max-content max-content;
                 gap: 0.4em 3em;
                 text-align: left;
+                font-size: 1.75vw;
             }
     </style>
   
@@ -390,8 +398,13 @@
             </div>
 
             <p> PhD<br>
-            <p>✧ &nbsp; <em>Globular clusters</em> &nbsp;&nbsp; ✧ &nbsp; <em>  Multiple stellar populations</em></p>
-            <p>✧ &nbsp; <em>  Stellar kinematics</em> &nbsp;&nbsp; ✧ &nbsp; <em>  Photometry and spectroscopy</em><br><br></p>
+            <div class="topic-grid">
+                <span>✧ <em>Globular clusters</em></span>
+                <span>✧ <em>Multiple stellar populations</em></span>
+                <span>✧ <em>Stellar kinematics</em></span>
+                <span>✧ <em>Photometry and spectroscopy</em></span>
+            </div>
+
             <p> Masters<br>✧  &nbsp; <em>  Reverberation mapping of AGN</em><br><br><br></p>
         </div>
         <!-- Creating a cute little box for the hyperlinks which sits in the middle of the page-->
