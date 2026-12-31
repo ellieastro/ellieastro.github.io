@@ -19,16 +19,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
     
     <style>
-    
-    body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    border: 6px groove rgba(204, 163, 255, 0.6);
-    pointer-events: none;
-    z-index: 9999;
-    }
-
         /* Section to describe how the format will change for the mobile version */
         @media (max-width: 768px) {
             .top-section { /* Header including background with gradient */
@@ -326,13 +316,21 @@
                 width: 12vw;
                 height: 5vw;
             }
+            html {
+            box-sizing: border-box;
+            border: 6px groove rgba(204, 163, 255, 0.6);
+            min-height: 100%;
+            }
+
+            *, *::before, *::after {
+            box-sizing: inherit;
+            }
     </style>
   
 <!-- Header section including photograph, name, affiliations and contact email -->
     
 </head>
 <body>
-<body style="margin: 6px;">
 <div class="top-section">
     <img src="Website/avatar-circle_.png" alt="Ellen Leitinger" style="width: 24vw; transform: translateX(-4vw); justify-content: center;">
         <div class="text-section">
