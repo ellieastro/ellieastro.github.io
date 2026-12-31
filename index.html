@@ -115,17 +115,17 @@
                 font-family: 'Crimson Pro', serif;
                 font-weight: 200; 
             }
-            body, p, h1, h2, h3, a, a2 { /* Set the text colour to be white for all the text elements */
+            body, p, h1, h2, h3, a { /* Set the text colour to be white for all the text elements */
                 color: #D5D5F6;
             }
-            a, a2 {
+            a {
                 color: deepskyblue; /* Set the hyperlink color to light blue */
                 text-decoration: none; /* Remove hyperlink underline */
             }
-            a, a2:hover {
+            a :hover {
                 text-decoration: underline; /* Use underline only on the hover */
             }
-            h1, p, a, a2 { /* Adjust the margins for the header, paragraphs and hyperlinks */
+            h1, p, a { /* Adjust the margins for the header, paragraphs and hyperlinks */
                 margin: 0vw; 
             }
             h2 { /* Centre the headers */
@@ -246,14 +246,14 @@
             body, p, h1, h2, h3, a { /* Set the text colour to be white for all the text elements */
                 color: #D5D5F6;
             }
-            a, a2 { /* Set the hyperlink color to light blue and remove the underline */
+            a { /* Set the hyperlink color to light blue and remove the underline */
                 color: deepskyblue;
                 text-decoration: none;
             }
-            a, a2:hover {
+            a :hover {
                 text-decoration: underline; /* Use underline only on the hover */
             }
-            h1, p, a, a2 { /* Adjust the margins for the header, paragraphs and hyperlinks */
+            h1, p, a { /* Adjust the margins for the header, paragraphs and hyperlinks */
                 margin: 0vw; 
             }
             h1 {
@@ -272,6 +272,9 @@
             }
             a{
                 font-size: 1.75vw;
+            }
+            a.caption-link { /* Keep caption links as the saem font size */
+                font-size: inherit;
             }
             .smaller-text { /* Define the opcaity of the small text */
                 opacity: 0.8;
@@ -374,7 +377,7 @@
         <figure>
             <img class="img2" src="Website/Uluru_bfarley.png" alt="Uluru BFarley">
             <figcaption>
-                <small class="smaller-text">The Milky Way above Uluru, as photographed by the incredible <a href="https://www.instagram.com/bfarleyphotos/"> Baillie Farley </a> </small>
+                <small class="smaller-text">The Milky Way above Uluru, as photographed by the incredible <a class="caption-link" href="https://www.instagram.com/bfarleyphotos/"> Baillie Farley </a> </small>
             </figcaption>
         </figure>
     </div>
@@ -407,7 +410,7 @@
         <figure>
             <img src="Website/GCs.png" alt="GC image">
             <figcaption>
-                <small class="smaller-text">The 30 Milky Way globular clusters used in my research. Images were obtained from <a2 href="https://people.smp.uq.edu.au/HolgerBaumgardt/globular/newdata/"> The Galactic Globular Cluster Database </a2>, with specific image credits listed within</small>
+                <small class="smaller-text">The 30 Milky Way globular clusters used in my research. Images were obtained from <a class="caption-link" href="https://people.smp.uq.edu.au/HolgerBaumgardt/globular/newdata/"> The Galactic Globular Cluster Database </a>, with specific image credits listed within</small>
             </figcaption>
         </figure>
         <figure>
