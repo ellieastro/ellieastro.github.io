@@ -19,6 +19,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
     
     <style>
+    
+    body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    border: 6px groove rgba(204, 163, 255, 0.6);
+    pointer-events: none;
+    z-index: 9999;
+    }
 
         /* Section to describe how the format will change for the mobile version */
         @media (max-width: 768px) {
@@ -323,6 +332,7 @@
     
 </head>
 <body>
+<body style="margin: 6px;">
 <div class="top-section">
     <img src="Website/avatar-circle_.png" alt="Ellen Leitinger" style="width: 24vw; transform: translateX(-4vw); justify-content: center;">
         <div class="text-section">
